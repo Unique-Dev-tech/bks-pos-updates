@@ -1,0 +1,23 @@
+{
+  "id": "BKS-EB95-8C4C-8CDC-A597",
+  "cafe": "Hawaii LasoLas Bar",
+  "mode": "version",
+  "back": false,
+  "update": {
+    "version": "1.7.6",
+    "file": "BKS-POS-Setup-1.7.6.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.7.6/BKS-POS-Setup-1.7.6.exe",
+    "size": 98373109,
+    "sha256": "2e1c941011e8bedbcb1ea2f46f5a270f0d919c14b8d6acfa5f13d371d65c0129",
+    "notes": "- Daily salaries: pay staff every day, with advances and \"Pay everyone for this day\".\n- A backup is made every time the day is ended.\n- Choose the size of the category squares and their text (Settings → Language & keyboard).\n- More screens translated into Arabic and Kurdish.\n- Data and backup settings are kept for BKS support.",
+    "date": "2026-11-25",
+    "sig": "p/2jeFuP3//qo81CDJRHrtzbVNr2VyPCmhHnMgxtQRqV4RfDOHJbbcx9xcrNhEh3vB5m6oKWS9Dgk+c9y5P/DQ=="
+  },
+  "features": {
+    "games": true,
+    "delivery": true,
+    "inventory": true
+  },
+  "date": "2026-11-25",
+  "sig": "/V99xmIzkaD+QKOvdHFFb/rXd94kxU6GcY04AriDWy0FFJigBfmUCBPwv0dIdjBtOGkb1ptUH6fq6MTGSXCXBw=="
+}
