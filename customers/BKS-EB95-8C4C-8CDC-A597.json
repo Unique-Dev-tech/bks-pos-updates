@@ -4,20 +4,18 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.7.6",
-    "file": "BKS-POS-Setup-1.7.6.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.7.6/BKS-POS-Setup-1.7.6.exe",
-    "size": 98373109,
-    "sha256": "2e1c941011e8bedbcb1ea2f46f5a270f0d919c14b8d6acfa5f13d371d65c0129",
-    "notes": "- Daily salaries: pay staff every day, with advances and \"Pay everyone for this day\".\n- A backup is made every time the day is ended.\n- Choose the size of the category squares and their text (Settings → Language & keyboard).\n- More screens translated into Arabic and Kurdish.\n- Data and backup settings are kept for BKS support.",
+    "version": "1.7.7",
+    "file": "BKS-POS-Setup-1.7.7.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.7.7/BKS-POS-Setup-1.7.7.exe",
+    "size": 98375099,
+    "sha256": "87ab9cde2d234081e60eb7716336b55c30fe0ba62fe3343e2063dacc08c0f984",
+    "notes": "- Entry tickets: type how many entry tickets were sold (button next to Takeaway).\n- Ladies free: free drinks and shisha for ladies from their own menu, closed at 0 and sent to the printers automatically.\n- Everything is in the reports and the end-of-day report.",
     "date": "2026-11-25",
-    "sig": "p/2jeFuP3//qo81CDJRHrtzbVNr2VyPCmhHnMgxtQRqV4RfDOHJbbcx9xcrNhEh3vB5m6oKWS9Dgk+c9y5P/DQ=="
+    "sig": "ImAVGHQuSOAN0j2hDPmW9M2PCottZ63bvHmnw/gdkhq5Uw+Hkdlw3vfo8I0EtRxl8IB2zDbIWFzlRiro1WNjAQ=="
   },
   "features": {
-    "games": true,
-    "delivery": true,
-    "inventory": true
+    "entry": true
   },
   "date": "2026-11-25",
-  "sig": "/V99xmIzkaD+QKOvdHFFb/rXd94kxU6GcY04AriDWy0FFJigBfmUCBPwv0dIdjBtOGkb1ptUH6fq6MTGSXCXBw=="
+  "sig": "K8GQ6st1U+cv1euMWdsHDIy6gacFtA8F4MShnufQm8SICu4U/AM2DMX52VTFV85p/9hoLtlDRKWa2OF1i6yiDw=="
 }
