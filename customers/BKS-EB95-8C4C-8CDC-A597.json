@@ -1,21 +1,13 @@
 {
   "id": "BKS-EB95-8C4C-8CDC-A597",
   "cafe": "Hawaii LasoLas Bar",
-  "mode": "version",
+  "mode": "auto",
   "back": false,
-  "update": {
-    "version": "1.7.7",
-    "file": "BKS-POS-Setup-1.7.7.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.7.7/BKS-POS-Setup-1.7.7.exe",
-    "size": 98375099,
-    "sha256": "87ab9cde2d234081e60eb7716336b55c30fe0ba62fe3343e2063dacc08c0f984",
-    "notes": "- Entry tickets: type how many entry tickets were sold (button next to Takeaway).\n- Ladies free: free drinks and shisha for ladies from their own menu, closed at 0 and sent to the printers automatically.\n- Everything is in the reports and the end-of-day report.",
-    "date": "2026-11-25",
-    "sig": "ImAVGHQuSOAN0j2hDPmW9M2PCottZ63bvHmnw/gdkhq5Uw+Hkdlw3vfo8I0EtRxl8IB2zDbIWFzlRiro1WNjAQ=="
-  },
+  "update": null,
   "features": {
     "entry": true
   },
-  "date": "2026-11-25",
-  "sig": "K8GQ6st1U+cv1euMWdsHDIy6gacFtA8F4MShnufQm8SICu4U/AM2DMX52VTFV85p/9hoLtlDRKWa2OF1i6yiDw=="
+  "date": "2026-11-27",
+  "note": "Follow the latest update",
+  "sig": "2UttJioPrnULlD+0xdTEB6cpr3s5pvSncb0EOh8QZrELvKBZRWDQAORcNlSItS2FQP6dGDBfJ97ArU+i1EhACA=="
 }
