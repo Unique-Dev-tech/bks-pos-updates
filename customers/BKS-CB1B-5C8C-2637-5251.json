@@ -1,23 +1,14 @@
 {
   "id": "BKS-CB1B-5C8C-2637-5251",
   "cafe": "Del Mondo Cafe",
-  "mode": "version",
+  "mode": "hold",
   "back": false,
-  "update": {
-    "version": "1.9.15-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.15-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.15-delmondo.1/BKS-POS-Setup-1.9.15-delmondo.1.exe",
-    "size": 98317400,
-    "sha256": "020392010a3f0d4c7cec4058062ac3cdb5339395b8e0714af14636cb3d509145",
-    "notes": "Del Mondo (on 1.9.15): games by the minute with rounding, discounts in reports. Kept: tap the item first then how many, no comment button, later orders at the top, − and + in the middle of each line.",
-    "date": "2026-12-05",
-    "sig": "K9gctUEVhDz9vP/OumHYrRtzjxEspL8EODN27chRFHkJV/36neIiTEcrYP2BfSoGUBw175/rL2TpS51WOA4DAw=="
-  },
+  "update": null,
   "features": {
     "games": true,
     "delivery": true,
     "inventory": true
   },
-  "date": "2026-12-05",
-  "sig": "72ZeJllnad6VFLhxOQQJfBiJJorg0HMZXabJakW4mn+HXXnY731pXMhtrPjbqZjI5e7FMvxJNng0083jgGjFCA=="
+  "date": "2026-12-04",
+  "sig": "Xj2dm9htDpQGaZp7ajSk81odJzMow5TDl1sbwbxV4vaC0G573WHgSnvJlQsB4iZAw7gcd1hgKIC26Z5d4+04CA=="
 }
