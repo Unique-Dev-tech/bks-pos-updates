@@ -4,20 +4,20 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.15-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.15-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.15-delmondo.1/BKS-POS-Setup-1.9.15-delmondo.1.exe",
-    "size": 98317400,
-    "sha256": "020392010a3f0d4c7cec4058062ac3cdb5339395b8e0714af14636cb3d509145",
-    "notes": "Del Mondo (on 1.9.15): games by the minute with rounding, discounts in reports. Kept: tap the item first then how many, no comment button, later orders at the top, − and + in the middle of each line.",
-    "date": "2026-12-05",
-    "sig": "K9gctUEVhDz9vP/OumHYrRtzjxEspL8EODN27chRFHkJV/36neIiTEcrYP2BfSoGUBw175/rL2TpS51WOA4DAw=="
+    "version": "1.9.19-delmondo.1",
+    "file": "BKS-POS-Setup-1.9.19-delmondo.1.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.19-delmondo.1/BKS-POS-Setup-1.9.19-delmondo.1.exe",
+    "size": 98451131,
+    "sha256": "f034b6c39d4b9417ed30dccde4c371a2333565cdd8a32798c11bd59676a7318c",
+    "notes": "Del Mondo (on 1.9.19): all of 1.9.19. Kept: tap the item first then how many (also for items with options), no comment button, later orders at the top, − and + in the middle of each line.",
+    "date": "2026-12-07",
+    "sig": "NLczqLCUT/ycWYTjXWSB/iFhwU/7yJAMhhVuXgFrhyIaV77T+INBBXUzVe8DHeM+dpO5xWZ3uy3JPh9kfguiBg=="
   },
   "features": {
     "games": true,
     "delivery": true,
     "inventory": true
   },
-  "date": "2026-12-05",
-  "sig": "72ZeJllnad6VFLhxOQQJfBiJJorg0HMZXabJakW4mn+HXXnY731pXMhtrPjbqZjI5e7FMvxJNng0083jgGjFCA=="
+  "date": "2026-12-07",
+  "sig": "K+ljcTPP/2grPL5rVwi0EBr9W1HsBU8M5Fd4YOrb00Y3aywoVtiL4ZXPIihShf2YaquB3DZ9BKZCd+ac9FokBA=="
 }
