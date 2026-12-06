@@ -1,0 +1,10 @@
+{
+  "version": "1.9.19",
+  "file": "BKS-POS-Setup-1.9.19.exe",
+  "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.19/BKS-POS-Setup-1.9.19.exe",
+  "size": 98580357,
+  "sha256": "a6f425cd8d0076ffeca2805ff20387fb0a4b0f78026411377fdeeeca701bf284",
+  "notes": "- Each user keeps their own language and screen look (order screen layout, buttons, sizes). Alpha switches to them on sign-in, on any computer.\n- Order screen look: 5 layouts, square buttons, theme or strong colours, and what happens when paying.\n- Games tile can be moved; How many works for per-game items.\n- Fingerprint and face attendance devices (ZKTeco, Hikvision, Dahua, other brands, or file import).\n- Kitchen screen, customer screen, Telegram owner alerts and FIB QR payments.\n- Catering, customers and loyalty, gift vouchers, reservations, happy hour, item options and split the bill.\n- Shisha coal reminder, Ramadan countdown, suppliers and purchase orders, advances limit, fixed top bar, games timer size.",
+  "date": "2026-12-06T21:40:13.511Z",
+  "sig": "KvbV7nrX+PJMVZtKJuv6OfIdtEn96+64y1yLazyw+0cehM5+ic5v4gJ7Z0KYt1Npz49kabF54jsg/UkgTSACBA=="
+}
