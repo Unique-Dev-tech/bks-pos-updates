@@ -4,14 +4,14 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.20-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.20-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.20-delmondo.1/BKS-POS-Setup-1.9.20-delmondo.1.exe",
-    "size": 98489959,
-    "sha256": "6ca5cba0e92cd540f92088b183f4b9b078165969ea78141b93868a2609f14be6",
-    "notes": "Del Mondo (on 1.9.20): online QR menu and everything new in 1.9.20. Kept: tap the item first then how many (also for items with options), no comment button, later orders at the top, − and + in the middle of each line.",
+    "version": "1.9.20-delmondo.2",
+    "file": "BKS-POS-Setup-1.9.20-delmondo.2.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.20-delmondo.2/BKS-POS-Setup-1.9.20-delmondo.2.exe",
+    "size": 98476814,
+    "sha256": "8a67c2ef7c238e0cb3afc8c3f8122f911e0973f445621ab6fc153cebd8d7953a",
+    "notes": "Del Mondo (on 1.9.20): table QR stickers open the online menu directly. Kept: tap the item first then how many, no comment button, later orders at the top, − and + in the middle of each line.",
     "date": "2026-12-07",
-    "sig": "dTIU+gld19UQN9z5mn+UFaPralXbTGwj1oLh8RXT3BI6Ji/IdA+/b+hkxqP3cKTRk5jDAr27IpnvVE/+YxZeCg=="
+    "sig": "F/8AaDMXXhBQmgW0bqKGy+MiH8WmNZaruRkdgZ+v2lAL0mGiLeRpsJugZt591qu+rW3Ech3FW0uXulMwI1vsDA=="
   },
   "features": {
     "games": true,
@@ -19,5 +19,5 @@
     "inventory": true
   },
   "date": "2026-12-07",
-  "sig": "gi/BuO4n2sQFNgJ/4SP4z0LU6MhZDX5g/PHKQg+WqCCmj/tvcSlQmLJO55koVKaZ6kjp7WjfDsIi1AGRUpL6Cw=="
+  "sig": "jCe8Skw0DBykUlRMuvHogYjiaGbCvi/oI2me1iJ0zvNXrJuMC7MYepEOCEST1P+8QeuBXTJxmAvd+jLuNSZhBw=="
 }
