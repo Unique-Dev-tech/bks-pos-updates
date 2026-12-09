@@ -4,20 +4,20 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.20-delmondo.2",
-    "file": "BKS-POS-Setup-1.9.20-delmondo.2.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.20-delmondo.2/BKS-POS-Setup-1.9.20-delmondo.2.exe",
-    "size": 98476814,
-    "sha256": "8a67c2ef7c238e0cb3afc8c3f8122f911e0973f445621ab6fc153cebd8d7953a",
-    "notes": "Del Mondo (on 1.9.20): table QR stickers open the online menu directly. Kept: tap the item first then how many, no comment button, later orders at the top, − and + in the middle of each line.",
-    "date": "2026-12-07",
-    "sig": "F/8AaDMXXhBQmgW0bqKGy+MiH8WmNZaruRkdgZ+v2lAL0mGiLeRpsJugZt591qu+rW3Ech3FW0uXulMwI1vsDA=="
+    "version": "1.9.21-delmondo.1",
+    "file": "BKS-POS-Setup-1.9.21-delmondo.1.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.21-delmondo.1/BKS-POS-Setup-1.9.21-delmondo.1.exe",
+    "size": 98484265,
+    "sha256": "721b7e2e0f152ee19e2fd31e58d93fded7976c0937c91896043cafeaaf16dd3e",
+    "notes": "Del Mondo (on 1.9.21): reports page shows the same report as the PDF and Excel (with the orders list); voids of the same item on the same table are one line; online menu shows the chosen category. Kept: tap the item first then how many, no comment button, later orders at the top, − and + in the middle of each line.",
+    "date": "2026-12-10",
+    "sig": "uO4saWACnG5ITw3WGtSWgw/aXBH6MnPoUhYcqyA4xszDdZrk/K4rKrTFBKfmJvPqyNlweSjniAUeuL3R6838Bw=="
   },
   "features": {
     "games": true,
     "delivery": true,
     "inventory": true
   },
-  "date": "2026-12-07",
-  "sig": "jCe8Skw0DBykUlRMuvHogYjiaGbCvi/oI2me1iJ0zvNXrJuMC7MYepEOCEST1P+8QeuBXTJxmAvd+jLuNSZhBw=="
+  "date": "2026-12-10",
+  "sig": "UteIpSa+ycX01+ra2CW/VSWIVjIEs1l4PXGt/96sn5qhdK2DX4Sgtxzd76Kz7ZjTbt2M9+1mhnqRYXiIQBOeAw=="
 }
