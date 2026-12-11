@@ -4,20 +4,20 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.21-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.21-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.21-delmondo.1/BKS-POS-Setup-1.9.21-delmondo.1.exe",
-    "size": 98484265,
-    "sha256": "721b7e2e0f152ee19e2fd31e58d93fded7976c0937c91896043cafeaaf16dd3e",
-    "notes": "Del Mondo (on 1.9.21): reports page shows the same report as the PDF and Excel (with the orders list); voids of the same item on the same table are one line; online menu shows the chosen category. Kept: tap the item first then how many, no comment button, later orders at the top, − and + in the middle of each line.",
-    "date": "2026-12-10",
-    "sig": "uO4saWACnG5ITw3WGtSWgw/aXBH6MnPoUhYcqyA4xszDdZrk/K4rKrTFBKfmJvPqyNlweSjniAUeuL3R6838Bw=="
+    "version": "1.9.25-delmondo.1",
+    "file": "BKS-POS-Setup-1.9.25-delmondo.1.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.25-delmondo.1/BKS-POS-Setup-1.9.25-delmondo.1.exe",
+    "size": 98502192,
+    "sha256": "15b8089fcd4ebefb64afb780b453765996861f0f3c3d268768abbd8df8f0eacb",
+    "notes": "Del Mondo 1.9.25: new photo QR menu, separate data files, all Del Mondo changes kept",
+    "date": "2026-12-12",
+    "sig": "S1cDX5ArTgHoNGCKosQVTrBS9u4sAAT2u4JpSV0LFh6u5P0+zdWNoiLHdTzV8B0uTAw2iQnKc96UWODRsmoPDg=="
   },
   "features": {
     "games": true,
     "delivery": true,
     "inventory": true
   },
-  "date": "2026-12-10",
-  "sig": "UteIpSa+ycX01+ra2CW/VSWIVjIEs1l4PXGt/96sn5qhdK2DX4Sgtxzd76Kz7ZjTbt2M9+1mhnqRYXiIQBOeAw=="
+  "date": "2026-12-12",
+  "sig": "JJoYpf+5DqAO5OYb9I71B4cvog8wVvj8qMznJWrn9FVYxMu+Q2ey0wwHVSKk4ajrjpXVnZg/qNQKO000EMyVCA=="
 }
