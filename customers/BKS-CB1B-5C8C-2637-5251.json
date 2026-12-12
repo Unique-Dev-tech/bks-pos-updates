@@ -4,20 +4,20 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.25-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.25-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.25-delmondo.1/BKS-POS-Setup-1.9.25-delmondo.1.exe",
-    "size": 98502192,
-    "sha256": "15b8089fcd4ebefb64afb780b453765996861f0f3c3d268768abbd8df8f0eacb",
-    "notes": "Del Mondo 1.9.25: new photo QR menu, separate data files, all Del Mondo changes kept",
-    "date": "2026-12-12",
-    "sig": "S1cDX5ArTgHoNGCKosQVTrBS9u4sAAT2u4JpSV0LFh6u5P0+zdWNoiLHdTzV8B0uTAw2iQnKc96UWODRsmoPDg=="
+    "version": "1.9.27-delmondo.1",
+    "file": "BKS-POS-Setup-1.9.27-delmondo.1.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.27-delmondo.1/BKS-POS-Setup-1.9.27-delmondo.1.exe",
+    "size": 98501316,
+    "sha256": "64fdd5dd2cc75ac85c283e20e9b592ea93b9d48aac9e4a8cc53c5e455b447afc",
+    "notes": "Del Mondo 1.9.27: all 1.9.27 changes, all Del Mondo changes kept",
+    "date": "2026-12-13",
+    "sig": "LD2kFFtuwayoYo2EdwEx7uaDqY3+O+sz581pu5iXwRiITiS1UuW2zw+a2WzkylmtBKKIxbqaJhsMzFjw7R05Aw=="
   },
   "features": {
     "games": true,
     "delivery": true,
     "inventory": true
   },
-  "date": "2026-12-12",
-  "sig": "JJoYpf+5DqAO5OYb9I71B4cvog8wVvj8qMznJWrn9FVYxMu+Q2ey0wwHVSKk4ajrjpXVnZg/qNQKO000EMyVCA=="
+  "date": "2026-12-13",
+  "sig": "NX4lMU8HUS80su8vrZ1NBVj5X2VLafeya6JqkCjVGOSEn5WZKJP4pvdGzFGgN4daAVDYyZuEsOBd0QngQL3MDg=="
 }
