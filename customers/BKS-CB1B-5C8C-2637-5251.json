@@ -4,14 +4,14 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.28-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.28-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.28-delmondo.1/BKS-POS-Setup-1.9.28-delmondo.1.exe",
-    "size": 98514779,
-    "sha256": "12fdae7d10efafd240abe76142b820f047916d855c1ce26f6a87e5cd2d080f82",
-    "notes": "Del Mondo 1.9.28: all 1.9.28 changes, all Del Mondo changes kept",
+    "version": "1.9.29-delmondo.1",
+    "file": "BKS-POS-Setup-1.9.29-delmondo.1.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.29-delmondo.1/BKS-POS-Setup-1.9.29-delmondo.1.exe",
+    "size": 99195270,
+    "sha256": "65320dc1f73273734689b79f743e1b6ae7eab9632cee9ba086e4e3bd2e4d159f",
+    "notes": "Del Mondo 1.9.29: all 1.9.29 changes, all Del Mondo changes kept",
     "date": "2026-12-14",
-    "sig": "lgeItOn107PdaIq8hLRYEQs3OcKeoeOAX3fZqQZJqxwsSAZ3sif5jMzScQcnb1oHcmgWmfnpXj+eXj3n74KbDg=="
+    "sig": "89NvNhgubnAa7FM9rMTiNWGXnSZwbAOKhvFqxHrOh3w2ammoeHt+9Kom24sbI3I51dg0sMXG6W3nqVCPLZVqBA=="
   },
   "features": {
     "games": true,
@@ -19,5 +19,5 @@
     "inventory": true
   },
   "date": "2026-12-14",
-  "sig": "Nq9ld6YV4bywOE25u01PyF2wgHWdEtLpZKz3/hNd3XZq4T1nkTQ/vDZT79v/Bq0OkM3tld4JmegNcKyE4lbgDA=="
+  "sig": "CmOvYLscIaXFsFczYX5s+4XYF3N7L7IQKD3ffyVWIhV5UFHSuEwbvTRw5T48DNZRJiBiMjbpEzK1JVQkBuyWBA=="
 }
