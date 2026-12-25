@@ -4,20 +4,29 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.30-delmondo.1",
-    "file": "BKS-POS-Setup-1.9.30-delmondo.1.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.30-delmondo.1/BKS-POS-Setup-1.9.30-delmondo.1.exe",
-    "size": 99198726,
-    "sha256": "2dc55d17e05fc1c9adb04f235427817556d8c0067df50d92b7d0879b36c7161c",
-    "notes": "Del Mondo 1.9.30: all 1.9.30 changes, all Del Mondo changes kept",
-    "date": "2026-12-14",
-    "sig": "K96vNPwBLpYMbcqQXcDjENn/GZChVN+JTqTjLxnt3wGaZiTijeRhk8JMc/xU1tD+iJIJkGepXn7b0xi8DvznBA=="
+    "version": "1.9.38",
+    "file": "BKS-POS-Setup-1.9.38.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.38/BKS-POS-Setup-1.9.38.exe",
+    "size": 99037461,
+    "sha256": "7a47ea225cc68af354bd94bfb094937a16867c58862f0b43c9d5208a456b46cd",
+    "notes": "Bigger bill: many more items are seen at once. Big colour squares with icons on the first page (Settings, First page). Animations. Online menu: customers order by name or one order for the table. Cloud backups are locked. Names on split bills, gift vouchers and end of day figures are corrected.",
+    "date": "2026-12-25",
+    "sig": "zzRwhs/78L5053XUoP0HUBDffiXi73eMSeiwtJzRHYkKVaty03MPbEx6R2oopjln9vBfU5pb/yuMrZwU3ReHCA=="
   },
   "features": {
     "games": true,
     "delivery": true,
-    "inventory": true
+    "inventory": true,
+    "ways": {
+      "itemFirst": true,
+      "qtyMiddle": true,
+      "noComments": true,
+      "newOnTop": true,
+      "reportDoc": true,
+      "groupVoids": true,
+      "qrCategory": true
+    }
   },
-  "date": "2026-12-14",
-  "sig": "L9wJmrWa51dEOBh/7gm5MUl4ZcNyad6lesy/uYhWY4fC7X+NqEu8fHK9plPILnYweSyx8nClougxdz0qkM3UDg=="
+  "date": "2026-12-25",
+  "sig": "4ZSwlGEkHPZS35cddTsIPWeGFpMJj/40Abs1CE33ZVkMjny4/a20N4HrOvjFBPRAwrdi5dyKBUxwpylc/Pd7Dw=="
 }
