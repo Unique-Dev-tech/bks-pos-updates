@@ -4,14 +4,14 @@
   "mode": "version",
   "back": false,
   "update": {
-    "version": "1.9.38",
-    "file": "BKS-POS-Setup-1.9.38.exe",
-    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.38/BKS-POS-Setup-1.9.38.exe",
-    "size": 99037461,
-    "sha256": "7a47ea225cc68af354bd94bfb094937a16867c58862f0b43c9d5208a456b46cd",
-    "notes": "Bigger bill: many more items are seen at once. Big colour squares with icons on the first page (Settings, First page). Animations. Online menu: customers order by name or one order for the table. Cloud backups are locked. Names on split bills, gift vouchers and end of day figures are corrected.",
+    "version": "1.9.39",
+    "file": "BKS-POS-Setup-1.9.39.exe",
+    "url": "https://github.com/Unique-Dev-tech/bks-pos-updates/releases/download/v1.9.39/BKS-POS-Setup-1.9.39.exe",
+    "size": 99043421,
+    "sha256": "5d6d3b92fe635ccb009f8cb5d203728f905595f6b6de7a0dff56bf2880291880",
+    "notes": "The settings of the first page fit on the screen. With 1.9.38: bigger bill, big colour squares on the first page, animations, orders by customer name in the online menu, locked cloud backups, and corrections.",
     "date": "2026-12-25",
-    "sig": "zzRwhs/78L5053XUoP0HUBDffiXi73eMSeiwtJzRHYkKVaty03MPbEx6R2oopjln9vBfU5pb/yuMrZwU3ReHCA=="
+    "sig": "eGHlW3FKDeilTBvu3kDuRiTnJZfIg/922srZidQikABrZZnOLJub1rB0s9FBf4Nx+ulfb3IbKOmyIlX41MGxCA=="
   },
   "features": {
     "games": true,
@@ -28,5 +28,5 @@
     }
   },
   "date": "2026-12-25",
-  "sig": "4ZSwlGEkHPZS35cddTsIPWeGFpMJj/40Abs1CE33ZVkMjny4/a20N4HrOvjFBPRAwrdi5dyKBUxwpylc/Pd7Dw=="
+  "sig": "gXKg7jV8ZNMNv0lWZ/f0xdd9YMe3+4V/uLD7jCmeca15f15K5OeiuY78Z8wWWFBnlTgsf8Q3u2d0SZ/N/QPQDA=="
 }
